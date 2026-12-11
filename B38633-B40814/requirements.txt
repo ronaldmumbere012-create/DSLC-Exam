@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+matplotlib
+statsmodels
+scikit-learn
+joblib
+jupyter
+nbformat
+requests
+beautifulsoup4
+nltk
+streamlit
